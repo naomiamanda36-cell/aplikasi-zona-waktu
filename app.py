@@ -51,4 +51,4 @@ for i, (nama, tz_name) in enumerate(list(ZONES.items())[:8]):
         st.metric(nama.split('(')[0], sekarang.strftime("%H:%M:%S"))
         st.caption(sekarang.strftime("%d %b %Y"))
 
-st.caption("Dibuat oleh Naomi Amanda - Tugas PTI 12")
+st.caption("Dibuat oleh LAAROY BAFFI MUTTAQQIIN- Tugas PTI 12")
